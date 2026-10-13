@@ -127,3 +127,14 @@ Links to articles I read in 2025 with a few notes to remind me of the topic.
 - "As the cost of software creation falls to zero, the bottleneck moves to the description of the problem."
 - "The cost of writing code collapsed, and the cost of reviewing, fixing and operating it is following, and I'm assuming it gets there. What's left of making software is finding out what people actually want, defining it precisely, and making it pleasant to use."
 "We are all product engineers now, whether we like it or not, and a lot of us won't."
+
+## October
+
+[Grieving the loss of details](https://purplesyringa.moe/blog/grieving-the-loss-of-details/)
+
+- "LLM-driven development optimized out every part that makes programming bearable for me, the job market decided it’s the future, and now that the one option in my life I thought constant disappeared, it turns out there there was never a decent alternative."
+
+[Software's centaur age may last decades](https://www.seangoedecke.com/softwares-centaur-age-may-last-decades/)
+
+- "Right now, human engineers paired with AI coding systems are more effective than either by themselves."
+- "Lean into the partnership. A guaranteed way to fail in a centaur age is to refuse to become a centaur. The idea that AI is a passing fad was a reasonable position to hold in 2023, but we’re way past that now. The AI financial bubble popping will not mean the end of AI. It’s here to stay."
