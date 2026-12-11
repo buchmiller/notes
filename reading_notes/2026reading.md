@@ -138,3 +138,7 @@ Links to articles I read in 2025 with a few notes to remind me of the topic.
 
 - "Right now, human engineers paired with AI coding systems are more effective than either by themselves."
 - "Lean into the partnership. A guaranteed way to fail in a centaur age is to refuse to become a centaur. The idea that AI is a passing fad was a reasonable position to hold in 2023, but we’re way past that now. The AI financial bubble popping will not mean the end of AI. It’s here to stay."
+
+[Accessibility and the new model of the internet](https://cassidoo.co/post/accessibility-and-the-internet/)
+
+- "A lot of people are making their applications accessible because if a human cannot navigate a website, an agent might not be able to either."
